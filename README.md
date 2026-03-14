@@ -1,1 +1,37 @@
 # CVPDL
+
+This repository contains three course assignments for **CVPDL**, covering topics in object detection, long-tailed object detection, and image generation.
+
+Detailed methodology, experiments, results, and analysis for each assignment are provided in the corresponding **report PDF** inside each folder.
+
+---
+
+## Repository Structure
+
+```bash
+CVPDL/
+├── Object_Detection/
+│   ├── src/
+│   ├── .gitignore
+│   ├── HW1-Object_Detection_slides.pdf
+│   ├── readme.md
+│   ├── report_R13942143.pdf
+│   └── requirements.txt
+│
+├── Long-Tailed_Object_Detection/
+│   ├── src/
+│   ├── .gitignore
+│   ├── HW2-Long-Tailed_Object_Detection_slides.pdf
+│   ├── readme.md
+│   ├── report_R13942143.pdf
+│   └── requirements.txt
+│
+├── Image_Generation/
+│   ├── src/
+│   ├── .gitignore
+│   ├── HW3-Image_Generation_slides.pdf
+│   ├── readme.md
+│   ├── report_R13942143.pdf
+│   └── requirements.txt
+│
+└── README.md
