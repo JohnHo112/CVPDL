@@ -1,0 +1,12 @@
+/CVPDL_hw2
+/dataset_yolo
+/runs
+data.yaml
+data_oversampled.yaml
+sample_submission.csv
+submission.csv
+yolo11n.pt
+ntu-cvpdl-2025-hw-2.zip
+/pred_vis
+/dataset_yolo_oversampled
+/dataset_yolo copy

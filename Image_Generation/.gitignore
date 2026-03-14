@@ -1,0 +1,8 @@
+mnist.zip
+mnist
+model.pth
+generated_image/
+diffusion_process.png
+runs/
+src/__pycache__
+__pycache__

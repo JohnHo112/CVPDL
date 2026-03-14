@@ -1,0 +1,13 @@
+__pycache__
+/runs
+/src/__pycache__
+/src/savefig.py
+/src/yolo11m-cls.pt
+/test
+/train
+/yolo_dataset
+ntu-cvpdl-2025-hw-1.zip
+sample_submission.csv
+yolo11n.pt
+dataset.yaml
+submission.csv

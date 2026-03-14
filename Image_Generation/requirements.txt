@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch
+torchvision
+numpy
+tqdm
+opencv-python
+scikit-learn
+tensorboard
+pytorch-fid
